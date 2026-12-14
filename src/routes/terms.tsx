@@ -9,7 +9,7 @@ export const Route = createFileRoute("/terms")({
       path: "/terms",
       title: "Terms of Service | DentDock",
       description:
-        "The terms governing your use of DentDock: accounts, billing, text messages, refunds, patient payments, acceptable use and liability.",
+        "The terms governing your use of DentDock: accounts, billing, text messages, refunds, patient payments, templates, acceptable use and liability.",
       crumbs: [{ name: "Terms of Service", path: "/terms" }],
       faq: [],
     }),
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/terms")({
 
 function TermsPage() {
   return (
-    <LegalLayout title="Terms of Service" updated="4 November 2026">
+    <LegalLayout title="Terms of Service" updated="14 December 2026">
       <p>
         These Terms of Service govern your use of DentDock. DentDock is a trading name of PARADIGM
         NETWORK LIMITED, a company registered in England and Wales (company number 16903048), whose
@@ -191,14 +191,34 @@ function TermsPage() {
         </p>
       </LegalSection>
 
-      <LegalSection heading="9. Availability">
+      <LegalSection heading="9. Templates and Suggested Wording">
+        <p>
+          DentDock comes with ready-made wording you can use, such as treatment plan, clinical note
+          and form templates (including medical history and consent forms), the wording on treatment
+          estimates and quotes, messages to patients, and a standard privacy notice for your
+          patients.
+        </p>
+        <p>
+          This wording is a starting point. It is general and is not legal, clinical or regulatory
+          advice, and DentDock does not give legal advice.
+        </p>
+        <p>
+          Before you use it, check that it is right for your practice, your patients and the
+          treatment you provide, and take your own professional or legal advice where you need to.
+          You can change it. Once you use it, it is your wording: you are responsible for your terms
+          with your patients and for what you send them, as you are for anything else you write in
+          DentDock.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="10. Availability">
         <p>
           We aim to maintain high availability, but we do not guarantee uninterrupted access.
           Planned maintenance will be communicated in advance where possible.
         </p>
       </LegalSection>
 
-      <LegalSection heading="10. Limitation of Liability">
+      <LegalSection heading="11. Limitation of Liability">
         <p>
           To the maximum extent permitted by law, PARADIGM NETWORK LIMITED shall not be liable for:
         </p>
@@ -213,7 +233,7 @@ function TermsPage() {
         </p>
       </LegalSection>
 
-      <LegalSection heading="11. Termination">
+      <LegalSection heading="12. Termination">
         <p>
           We may suspend or terminate your account if you breach these terms, fail to pay, or use
           the platform in a way that puts other users or patient data at risk.
@@ -226,14 +246,25 @@ function TermsPage() {
         </p>
       </LegalSection>
 
-      <LegalSection heading="12. Governing Law">
+      <LegalSection heading="13. Changes to These Terms">
+        <p>
+          We may update these terms. If a change affects your rights or what you pay, we will tell
+          your practice's owners by email and in DentDock at least 30 days before it takes effect,
+          and ask an owner to agree to it the next time they sign in. If you don't agree, you can
+          cancel before the change takes effect, as in section 5. Smaller changes, such as clearer
+          wording or more detail, take effect when we publish them, and the date at the top of this
+          page shows the latest update.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="14. Governing Law">
         <p>
           These terms are governed by the laws of England and Wales. Any disputes shall be subject
           to the exclusive jurisdiction of the courts of England and Wales.
         </p>
       </LegalSection>
 
-      <LegalSection heading="13. Contact">
+      <LegalSection heading="15. Contact">
         <p>
           PARADIGM NETWORK LIMITED (trading as DentDock)
           <br />
